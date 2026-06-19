@@ -1,0 +1,6 @@
+node_modules/
+sidebar/editor.bundle.js
+web-ext-artifacts/
+source-code.zip
+.DS_Store
+*.log

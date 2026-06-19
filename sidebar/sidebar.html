@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Note Markdown Editor</title>
+  <link rel="stylesheet" href="sidebar.css">
+  <script defer src="editor.bundle.js"></script>
+</head>
+<body>
+  <div class="toolbar" id="toolbar">
+    <button type="button" data-cmd="toggleBold" title="Bold (Ctrl+B)" aria-label="Bold">
+      <svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 3h4.5a2.5 2.5 0 0 1 1.7 4.3A2.5 2.5 0 0 1 8.5 13H4zm2 1.6v2.4h2.5a1.2 1.2 0 0 0 0-2.4zM6 9.2v2.4h2.5a1.2 1.2 0 0 0 0-2.4z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+    </button>
+    <button type="button" data-cmd="toggleStrikethrough" title="Strikethrough (Ctrl+Shift+X)" aria-label="Strikethrough">
+      <svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M5 5.5c0-1 .8-1.8 2.5-1.8s2.5.6 2.5 1.6M5 10.5c.4 1.2 1.5 1.8 3 1.8 1.8 0 3-.8 3-2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </button>
+    <button type="button" data-cmd="toggleHighlight" title="Highlight (Ctrl+H)" aria-label="Highlight">
+      <svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 13h10M8 2.5v7M5.5 5L8 2.5 10.5 5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="11" width="10" height="2" fill="currentColor" opacity="0.3"/></svg>
+    </button>
+    <span class="toolbar-sep"></span>
+    <button type="button" data-cmd="insertLink" title="Link (Ctrl+K)" aria-label="Link">
+      <svg viewBox="0 0 16 16" width="14" height="14"><path d="M6.5 9.5l3-3M5 11l-1 1a2 2 0 0 1-2.8-2.8l2-2M11 5l1-1a2 2 0 0 1 2.8 2.8l-2 2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </button>
+    <span class="toolbar-sep"></span>
+    <button type="button" data-cmd="toggleList" title="Bullet list (Ctrl+L)" aria-label="Bullet list">
+      <svg viewBox="0 0 16 16" width="14" height="14"><circle cx="3" cy="4" r="1" fill="currentColor"/><circle cx="3" cy="8" r="1" fill="currentColor"/><circle cx="3" cy="12" r="1" fill="currentColor"/><path d="M6 4h7M6 8h7M6 12h7" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </button>
+    <button type="button" data-cmd="toggleCheckbox" title="Checkbox (Ctrl+Shift+C)" aria-label="Checkbox">
+      <svg viewBox="0 0 16 16" width="14" height="14"><rect x="2" y="2" width="5" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M3 4.2l1 1 2-2.2" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 4h4M9 8h4M2 11h5M9 12h4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div id="editor"></div>
+  <script defer src="sidebar.js"></script>
+</body>
+</html>

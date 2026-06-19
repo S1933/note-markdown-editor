@@ -1,0 +1,26 @@
+{
+  "name": "note-markdown-editor",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A simple markdown note-taking extension in the Firefox sidebar.",
+  "scripts": {
+    "build:js": "node build.mjs",
+    "watch:js": "node build.mjs --watch",
+    "lint": "web-ext lint",
+    "run": "web-ext run --firefox /Applications/Firefox.app/Contents/MacOS/firefox",
+    "build": "npm run build:js && web-ext build --overwrite-dest",
+    "dev": "npm run watch:js & npm run run"
+  },
+  "devDependencies": {
+    "@codemirror/commands": "^6.10.3",
+    "@codemirror/lang-markdown": "^6.5.0",
+    "@codemirror/language": "^6.12.3",
+    "@codemirror/search": "^6.7.1",
+    "@codemirror/state": "^6.6.0",
+    "@codemirror/view": "^6.43.1",
+    "@lezer/highlight": "^1.2.3",
+    "@lezer/markdown": "^1.6.4",
+    "esbuild": "^0.28.1",
+    "web-ext": "^8.0.0"
+  }
+}
